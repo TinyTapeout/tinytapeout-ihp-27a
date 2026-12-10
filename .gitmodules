@@ -1,12 +1,12 @@
 [submodule "tt-multiplexer"]
 	path = tt-multiplexer
 	url = https://github.com/TinyTapeout/tt-multiplexer/
+	branch = dev-ihp-sg13cmos5l
 [submodule "tt"]
 	path = tt
 	url = https://github.com/TinyTapeout/tt-support-tools
+	branch = main
 [submodule "IHP-Open-PDK"]
 	path = IHP-Open-PDK
 	url = https://github.com/TinyTapeout/IHP-Open-PDK
-[submodule "librelane"]
-	path = librelane
-	url = https://github.com/TinyTapeout/librelane
+	branch = tt-cmos5l

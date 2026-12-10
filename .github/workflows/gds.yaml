@@ -17,9 +17,9 @@ jobs:
       # TT + year + sequential id (27a = 01, 27b = 02)
       FOUNDRY_ID: TT2701
       PYTHONIOENCODING: utf-8
-      PDK: ihp-sg13g2
+      PDK: ihp-sg13cmos5l
       PDK_ROOT: ${{ github.workspace }}/IHP-Open-PDK
-      TT_CONFIG: ihp-sg13g2.yaml
+      TT_CONFIG: ihp-sg13cmos5l-25.yaml
       # Uncomment the following line to build only the specified projects:
       #TT_ONLY_PROJECTS: tt_um_chip_rom,tt_um_factory_test
 
@@ -32,9 +32,9 @@ jobs:
 
       # Nix 2.35.0 (2026-07-13) added an isShallow() guard throwing
       # "is a shallow Git repository, so 'revCount' is not available".
-      # Work around this by unshallowing the librelane submodule.
-      - name: Unshallow the librelane submodule
-        run: git -C librelane fetch --unshallow
+      # flake-compat runs fetchGit on the tt-multiplexer checkout, so unshallow it.
+      - name: Unshallow the tt-multiplexer submodule
+        run: git -C tt-multiplexer fetch --unshallow
 
       - name: Free disk space
         run: |
@@ -49,7 +49,7 @@ jobs:
           cache: 'pip'
       - run: pip install -r tt-multiplexer/py/requirements.txt -r tt/requirements.txt -r verilog/dv/mux/requirements.txt
 
-      - name: Update caravel configuration
+      - name: Update shuttle configuration
         run: python ./tt/configure.py --update-shuttle
 
       - name: Install Nix and configure FOSSi cache
@@ -60,22 +60,22 @@ jobs:
             extra-trusted-public-keys = nix-cache.fossi-foundation.org:3+K59iFwXqKsL7BNu6Guy0v+uTlwsxYQxjspXzqLYQs=
 
       - name: Harden Chip ROM
-        run: nix-shell $GITHUB_WORKSPACE/librelane/shell.nix --run "python -m librelane --pdk-root $PDK_ROOT --manual-pdk --pdk $PDK tt/rom/config.json"
+        run: nix-shell $GITHUB_WORKSPACE/tt-multiplexer/shell.nix --run "python -m librelane --pdk-root $PDK_ROOT --manual-pdk --pdk $PDK tt/rom/config.json"
 
       - name: Harden tt_ctrl
         working-directory: tt-multiplexer/ol2/tt_ctrl
-        run: nix-shell $GITHUB_WORKSPACE/librelane/shell.nix --run "python build.py"
+        run: nix-shell $GITHUB_WORKSPACE/tt-multiplexer/shell.nix --run "python build.py"
 
       - name: Harden tt_mux
         working-directory: tt-multiplexer/ol2/tt_mux
-        run: nix-shell $GITHUB_WORKSPACE/librelane/shell.nix --run "python build.py"
+        run: nix-shell $GITHUB_WORKSPACE/tt-multiplexer/shell.nix --run "python build.py"
 
       - name: Copy macros
         run: python ./tt/configure.py --copy-macros
 
       - name: Harden tt_top
         working-directory: tt-multiplexer/ol2/tt_top
-        run: nix-shell $GITHUB_WORKSPACE/librelane/shell.nix --run "python build.py"
+        run: nix-shell $GITHUB_WORKSPACE/tt-multiplexer/shell.nix --run "python build.py"
 
       - name: Copy final results
         run: python ./tt/configure.py --copy-final-results
@@ -117,7 +117,7 @@ jobs:
           wget https://github.com/TinyTapeout/klayout/releases/download/v0.30.12/klayout_0.30.12-1_ubuntu26.04_amd64.deb
           sudo apt-get update && sudo apt-get install -y ./klayout_0.30.12-1_ubuntu26.04_amd64.deb
 
-      - name: Generate fill and add logo
+      - name: Generate fill
         working-directory: fill
         run: make fill KLAYOUT_CMD=/usr/bin/klayout -j2
 
