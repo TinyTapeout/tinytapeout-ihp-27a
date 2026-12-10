@@ -1,7 +1,7 @@
-id: 'ttihp26b'
-name: 'Tiny Tapeout IHP 26b'
-pdk: 'ihp-sg13g2'
-end_date: '2026-09-21'
+id: 'ttihp27a'
+name: 'Tiny Tapeout IHP 27a'
+pdk: 'ihp-sg13cmos5l'
+end_date: '2027-03-08'
 project_dir: 'projects'
 top_level_macro: 'tt_ihp_wrapper'
 powered_netlists: false
