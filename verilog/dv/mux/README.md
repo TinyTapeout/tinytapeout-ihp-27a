@@ -1,35 +1,18 @@
 # MUX Testbench
 
-This testbench can simulate the entire TinyTapeout chip
-It can either operate in a fast mode using simple
-stand-ins for the standard cells, or use the gate models provided by Skywater
-with unit delays for a more detailed simulation.
+This cocotb testbench simulates the entire Tiny Tapeout chip.
 
-Two simulators are supported:
+GNU Make is used to kick-off simulations. There are three common Make targets to run:
 
- * `SIM=icarus` - use Icarus Verilog to simulate the design. This is the slower
-   option, but supports delay annotations and can use the real Skywater PDK cells;
+ * `make test_mux` - run an RTL simulation.
 
- * `SIM=verilator` - uses Verilator to simulate the design. This is a much faster
-   option (~10x faster), but has to use simple fast models of the PDK cells rather
-   than the `primitive` versions provided by Skywater. It does not support delay
-   annotations;
-
-GNU Make is used to kick-off simulations, and the testbench is written in CocoTB.
-There are three common Make targets to run:
-
- * `make test_mux` - run the simulation with the fast, simple models.
-   This supports both Icarus Verilog and Verilator.
-
- * `make test_mux_gl` - run a gate-level simulation with the real
-   PDK cells and unit delays. This only supports Icarus Verilog as a simulator.
+ * `make test_mux_gl` - run a gate-level simulation with the IHP SG13CMOS5L cell models.
 
  * `make clean` - deletes all build and test artefacts.
 
-There are a few switches which can be used with either `make test_scan_controller`
-or `make test_scan_controller_gl`:
+There are a few switches which can be used with either `make test_mux` or `make test_mux_gl`:
 
- * `WAVES=yes/no` - whether to trace VCD waves from the design (enabling this
+ * `WAVES=yes/no` - whether to trace waves from the design (enabling this
    can have a significant impact on run speed);
 
- * `SIM=icarus/verilator` - select the simulator to use;
+ * `SIM=icarus/verilator` - select the simulator to use. CI uses Icarus Verilog.
