@@ -22,10 +22,10 @@ jobs:
       # Uncomment the following line to build only the specified projects:
       #TT_ONLY_PROJECTS: tt_um_chip_rom,tt_um_factory_test
 
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     steps:
       - name: checkout repo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           submodules: recursive
 
@@ -44,7 +44,7 @@ jobs:
           android: false
 
       - name: setup python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: '3.11'
           cache: 'pip'
@@ -86,14 +86,14 @@ jobs:
 
       - name: upload GDS artifact
         if: success() || failure()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: GDS
           path: tt-multiplexer/ol2/tt_top/runs/RUN_*/*
 
       - name: upload macros artifact
         if: success() || failure()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: macros
           path: |
@@ -107,7 +107,7 @@ jobs:
 
       - name: upload shuttle_index.json
         if: success() || failure()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: shuttle_index
           path: shuttle_index.json
@@ -115,8 +115,8 @@ jobs:
       - name: Install KLayout
         shell: bash
         run: |
-          wget https://github.com/TinyTapeout/klayout/releases/download/v0.29.12/klayout_0.29.12-1_amd64.deb
-          sudo apt-get update && sudo apt-get install -y ./klayout_0.29.12-1_amd64.deb
+          wget https://github.com/TinyTapeout/klayout/releases/download/v0.30.12/klayout_0.30.12-1_ubuntu26.04_amd64.deb
+          sudo apt-get update && sudo apt-get install -y ./klayout_0.30.12-1_ubuntu26.04_amd64.deb
 
       - name: Generate fill and add logo
         working-directory: fill
@@ -128,7 +128,7 @@ jobs:
           strm2oas foundry_submission/gds/$FOUNDRY_ID.gds foundry_submission/gds/$FOUNDRY_ID.oas
 
       - name: upload foundry submission directory
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         if: success() || failure()
         with:
           name: foundry_submission
@@ -154,7 +154,7 @@ jobs:
 
       - name: upload GL test results
         if: success() || failure()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: gl_test_vcd
           path: |

@@ -9,17 +9,17 @@ on:
 jobs:
   check_submission:
     name: Check user project submission
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     env:
       TT_CONFIG: ihp-sg13g2.yaml
     steps:
       - name: checkout repo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           submodules: recursive
 
       - name: setup python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: '3.11'
           cache: 'pip'
@@ -30,7 +30,7 @@ jobs:
 
       - name: upload shuttle_index.json
         if: success() || failure()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: shuttle_index
           path: shuttle_index.json
@@ -38,7 +38,7 @@ jobs:
   precheck:
     name: Run precheck
     if: github.event_name == 'pull_request'
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     env:
       PDK: ihp-sg13g2
       PDK_ROOT: /home/runner/pdk
@@ -47,12 +47,12 @@ jobs:
       TECH: ihp-sg13g2
     steps:
       - name: checkout repo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           submodules: recursive
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: '3.11'
           cache: 'pip'
@@ -82,7 +82,7 @@ jobs:
 
       - name: Get all project OAS files that have changed
         id: changed-files
-        uses: tj-actions/changed-files@v46
+        uses: tj-actions/changed-files@v47
         with:
           files: projects/tt_um_*/*.oas
 
@@ -98,7 +98,7 @@ jobs:
           done
 
       - name: Test Summary
-        uses: test-summary/action@v2.3
+        uses: test-summary/action@v2.6
         with:
           paths: 'tt/precheck/reports/results.xml'
         if: (success() || failure()) && steps.changed-files.outputs.any_changed == 'true'
@@ -111,7 +111,7 @@ jobs:
 
       - name: Upload reports
         if: (success() || failure()) && steps.changed-files.outputs.any_changed == 'true'
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: precheck-reports
           path: tt/precheck/reports
