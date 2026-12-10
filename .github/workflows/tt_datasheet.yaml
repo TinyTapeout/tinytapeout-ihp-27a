@@ -40,7 +40,7 @@ jobs:
           wget -P tt/docs/typst/resources/fonts https://github.com/google/fonts/raw/refs/heads/main/ofl/notocoloremoji/NotoColorEmoji-Regular.ttf
 
       - name: Install Typst
-        uses: typst-community/setup-typst@v5
+        uses: typst-community/setup-typst@fbac17edf51dfb2f55acc53e0519c58fc4c9f597 # v5.3.3
         with:
             typst-version: '0.13.1'
 

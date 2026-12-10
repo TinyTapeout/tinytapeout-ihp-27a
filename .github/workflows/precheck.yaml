@@ -34,7 +34,7 @@ jobs:
           sudo apt-get update && sudo apt-get install -y ./klayout_0.30.12-1_ubuntu26.04_amd64.deb
 
       - name: Download artifact (run id = ${{ github.event.workflow_run.id }})
-        uses: dawidd6/action-download-artifact@v24
+        uses: dawidd6/action-download-artifact@d63b86af1b34672e53c440b1b83979861906bad7 # v24
         id: download_artifact
         with:
           workflow: gds.yaml
@@ -92,7 +92,7 @@ jobs:
           sudo apt-get update && sudo apt-get install -y ./klayout_0.30.12-1_ubuntu26.04_amd64.deb
 
       - name: Download artifact (run id = ${{ github.event.workflow_run.id }})
-        uses: dawidd6/action-download-artifact@v24
+        uses: dawidd6/action-download-artifact@d63b86af1b34672e53c440b1b83979861906bad7 # v24
         id: download_artifact
         with:
           workflow: gds.yaml

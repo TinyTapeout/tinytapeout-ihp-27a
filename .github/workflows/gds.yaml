@@ -52,7 +52,7 @@ jobs:
         run: python ./tt/configure.py --update-shuttle
 
       - name: Install Nix and configure FOSSi cache
-        uses: cachix/install-nix-action@v31
+        uses: cachix/install-nix-action@3dc140bfc76c49fbd4dd958429132e3746bcb086 # v31.11.5
         with:
           extra_nix_config: |
             extra-substituters = https://nix-cache.fossi-foundation.org

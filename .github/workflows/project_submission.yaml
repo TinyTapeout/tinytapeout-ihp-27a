@@ -70,7 +70,7 @@ jobs:
           pdk_root: ${{ env.PDK_ROOT }}
 
       - name: Install Nix
-        uses: rikhuijzer/cache-install@v1.1.4
+        uses: rikhuijzer/cache-install@50abeb521fce724fa02aa370a9a4b4ebf4fbbe79 # v1.1.4
         with:
           key: nix-${{ hashFiles('tt/precheck/default.nix') }}
           nix_file: 'tt/precheck/default.nix'
@@ -82,7 +82,7 @@ jobs:
 
       - name: Get all project OAS files that have changed
         id: changed-files
-        uses: tj-actions/changed-files@v47
+        uses: tj-actions/changed-files@24d32ffd492484c1d75e0c0b894501ddb9d30d62 # v47.0.0
         with:
           files: projects/tt_um_*/*.oas
 
@@ -98,7 +98,7 @@ jobs:
           done
 
       - name: Test Summary
-        uses: test-summary/action@v2.6
+        uses: test-summary/action@37b508cfee6d4d080eedd00b5bb240a6a784a6a5 # v2.6
         with:
           paths: 'tt/precheck/reports/results.xml'
         if: (success() || failure()) && steps.changed-files.outputs.any_changed == 'true'
