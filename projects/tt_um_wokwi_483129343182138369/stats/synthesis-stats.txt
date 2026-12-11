@@ -1,0 +1,91 @@
+105. Printing statistics.
+
+=== dff_cell ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+        5        - wires
+        5        - wire bits
+        4        - public wires
+        4        - public wire bits
+        4        - ports
+        4        - port bits
+        3   63.504 cells
+        1   48.989   sg13cmos5l_dfrbpq_1
+        1    7.258   sg13cmos5l_inv_2
+        1    7.258   sg13cmos5l_tiehi
+
+   Chip area for module '\dff_cell': 63.504000
+     of which used for sequential elements: 48.988800 (77.14%)
+
+=== not_cell ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+        2        - wires
+        2        - wire bits
+        2        - public wires
+        2        - public wire bits
+        2        - ports
+        2        - port bits
+        1    7.258 cells
+        1    7.258   sg13cmos5l_inv_2
+
+   Chip area for module '\not_cell': 7.257600
+     of which used for sequential elements: 0.000000 (0.00%)
+
+=== tt_um_wokwi_483129343182138369 ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+        8        - wires
+       22        - wire bits
+        8        - public wires
+       22        - public wire bits
+        4        - ports
+       18        - port bits
+        8   58.061 cells
+        8   58.061   sg13cmos5l_buf_1
+        4        - submodules
+        1        -   dff_cell
+        3        -   not_cell
+
+   Chip area for module '\tt_um_wokwi_483129343182138369': 58.060800
+     of which used for sequential elements: 0.000000 (0.00%)
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        |        +-Area including submodules.
+        |        | 
+       14  143.338 tt_um_wokwi_483129343182138369
+        3   63.504 dff_cell
+        1    7.258 not_cell
+
+        +----------Count including submodules.
+        |        +-Area including submodules.
+        |        | 
+       19        - wires
+       33        - wire bits
+       18        - public wires
+       32        - public wire bits
+       14        - ports
+       28        - port bits
+        -        - memories
+        -        - memory bits
+        -        - processes
+       14  143.338 cells
+        8   58.061   sg13cmos5l_buf_1
+        1   48.989   sg13cmos5l_dfrbpq_1
+        4    29.03   sg13cmos5l_inv_2
+        1    7.258   sg13cmos5l_tiehi
+        4   85.277 submodules
+        1   63.504   dff_cell
+        3   21.773   not_cell
+
+   Chip area for top module '\tt_um_wokwi_483129343182138369': 143.337600
+     of which used for sequential elements: 48.988800 (34.18%)
+
