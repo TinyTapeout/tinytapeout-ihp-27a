@@ -1,0 +1,48 @@
+# Tiny Tapeout project information (Wokwi project)
+project:
+  wokwi_id: "483130052322810881" # Set this to the ID of your Wokwi project (the number from the project's URL)
+  title: "Tiny Tapeout Template Logic Gate" # Project title
+  author: "Stephen Lee" # Your name
+  discord: "gdste123" # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
+  description: "I have no idea" # One line description of what your project does
+  language: "Wokwi" # other examples include SystemVerilog, Amaranth, VHDL, etc
+  clock_hz: 0 # Clock frequency in Hz (or 0 if not applicable)
+
+  # How many tiles your design occupies? A single tile is about 202x155 uM.
+  tiles: "micro" # Valid values: 1x1, 1x2, 2x2, 3x2, 4x2, 6x2, 8x2, 3x4, 4x4, 5x4, 6x4 or 8x4
+
+# The pinout of your project. Leave unused pins blank. DO NOT delete or add any pins.
+# This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
+pinout:
+  # Inputs
+  ui[0]: "hi"
+  ui[1]: "dg"
+  ui[2]: "jjt"
+  ui[3]: "hrd"
+  ui[4]: "sef"
+  ui[5]: "sgh"
+  ui[6]: "sed"
+  ui[7]: "gfhf"
+
+  # Outputs
+  uo[0]: "awe"
+  uo[1]: "ht"
+  uo[2]: "jutg"
+  uo[3]: "th"
+  uo[4]: "dhrt"
+  uo[5]: "se"
+  uo[6]: "ht"
+  uo[7]: "jfyt"
+
+  # Bidirectional pins
+  uio[0]: ""
+  uio[1]: ""
+  uio[2]: ""
+  uio[3]: ""
+  uio[4]: ""
+  uio[5]: ""
+  uio[6]: ""
+  uio[7]: ""
+
+# Do not change!
+yaml_version: 6
