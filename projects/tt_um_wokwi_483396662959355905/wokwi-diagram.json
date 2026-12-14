@@ -1,0 +1,271 @@
+{
+  "version": 1,
+  "author": "Uri Shaked",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-dip-switch-8",
+      "id": "sw1",
+      "top": -176.5,
+      "left": -161.7,
+      "rotate": 90,
+      "attrs": {}
+    },
+    { "type": "wokwi-vcc", "id": "pwr1", "top": -231.89, "left": -173.87, "attrs": {} },
+    {
+      "type": "board-tt-block-input",
+      "id": "chip1",
+      "top": -230.22,
+      "left": -3.62,
+      "attrs": { "verilogRole": "input" }
+    },
+    {
+      "type": "board-tt-block-output",
+      "id": "chip2",
+      "top": -188.53,
+      "left": 524.18,
+      "attrs": { "verilogRole": "output" }
+    },
+    { "type": "wokwi-gate-xor-2", "id": "gate11", "top": -192, "left": 182.4, "attrs": {} },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": -227.46,
+      "left": 677.05,
+      "attrs": { "color": "cyan", "flip": "1" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led2",
+      "top": -147.6,
+      "left": 676.2,
+      "attrs": { "color": "orange", "flip": "1" }
+    },
+    {
+      "type": "wokwi-gnd",
+      "id": "pwr6",
+      "top": -169.24,
+      "left": 778.31,
+      "rotate": 270,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-text",
+      "id": "text2",
+      "top": -202.71,
+      "left": -179.02,
+      "attrs": { "text": "A" }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "text3",
+      "top": -186.12,
+      "left": -178.9,
+      "attrs": { "text": "B" }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "text4",
+      "top": -174.15,
+      "left": -190.81,
+      "attrs": { "text": "Cin" }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "text29",
+      "top": -240,
+      "left": 691.2,
+      "attrs": { "text": "S1\n" }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "text30",
+      "top": -164.75,
+      "left": 679.72,
+      "attrs": { "text": "Cout" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led5",
+      "top": -317.01,
+      "left": -104.77,
+      "attrs": { "color": "green", "flip": "1" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led6",
+      "top": -319.93,
+      "left": -50.78,
+      "attrs": { "color": "yellow", "flip": "1" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led7",
+      "top": -317.26,
+      "left": -78.99,
+      "attrs": { "color": "red", "flip": "1" }
+    },
+    { "type": "wokwi-gnd", "id": "pwr3", "top": -277.5, "left": 75.7, "rotate": 270, "attrs": {} },
+    {
+      "type": "wokwi-text",
+      "id": "text35",
+      "top": -334.13,
+      "left": -91.1,
+      "attrs": { "text": "A" }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "text36",
+      "top": -334.64,
+      "left": -63.29,
+      "attrs": { "text": "B" }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "text37",
+      "top": -333.77,
+      "left": -39.25,
+      "attrs": { "text": "Cin" }
+    },
+    { "type": "wokwi-gate-xor-2", "id": "gate7", "top": -192, "left": 307.2, "attrs": {} },
+    { "type": "wokwi-gate-and-2", "id": "gate8", "top": -134.4, "left": 307.2, "attrs": {} },
+    { "type": "wokwi-gate-and-2", "id": "gate9", "top": -96, "left": 182.4, "attrs": {} },
+    { "type": "wokwi-gate-or-2", "id": "gate10", "top": -124.8, "left": 393.6, "attrs": {} },
+    {
+      "type": "wokwi-led",
+      "id": "led3",
+      "top": -320.4,
+      "left": -15,
+      "attrs": { "color": "orange", "flip": "1" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led4",
+      "top": -320.4,
+      "left": 23.4,
+      "attrs": { "color": "white", "flip": "1" }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "text1",
+      "top": -326.4,
+      "left": 9.6,
+      "attrs": { "text": "C\n" }
+    },
+    { "type": "wokwi-text", "id": "text5", "top": -326.4, "left": 48, "attrs": { "text": "D\n" } },
+    {
+      "type": "wokwi-text",
+      "id": "text6",
+      "top": -163.2,
+      "left": -172.8,
+      "attrs": { "text": "C\n" }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "text7",
+      "top": -153.6,
+      "left": -172.8,
+      "attrs": { "text": "D\n" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led8",
+      "top": -61.2,
+      "left": 676.2,
+      "attrs": { "color": "magenta", "flip": "1" }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "text8",
+      "top": -76.8,
+      "left": 691.2,
+      "attrs": { "text": "S2\n" }
+    },
+    { "type": "wokwi-gate-xor-2", "id": "gate1", "top": -9.6, "left": 172.8, "attrs": {} },
+    { "type": "wokwi-gate-xor-2", "id": "gate2", "top": 0, "left": 316.8, "attrs": {} },
+    { "type": "wokwi-gate-and-2", "id": "gate3", "top": 105.6, "left": 163.2, "attrs": {} },
+    { "type": "wokwi-gate-and-2", "id": "gate4", "top": 76.8, "left": 307.2, "attrs": {} },
+    { "type": "wokwi-gate-or-2", "id": "gate5", "top": 115.2, "left": 432, "attrs": {} },
+    {
+      "type": "wokwi-clock-generator",
+      "id": "clk1",
+      "top": -278.4,
+      "left": -220.8,
+      "attrs": { "frequency": "10k" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led9",
+      "top": -320.4,
+      "left": 167.4,
+      "attrs": { "color": "white", "flip": "1" }
+    }
+  ],
+  "connections": [
+    [ "pwr1:VCC", "sw1:8a", "red", [ "v0" ] ],
+    [ "pwr1:VCC", "sw1:7a", "red", [ "v0" ] ],
+    [ "pwr1:VCC", "sw1:6a", "red", [ "v0" ] ],
+    [ "pwr1:VCC", "sw1:5a", "red", [ "v0" ] ],
+    [ "pwr1:VCC", "sw1:4a", "red", [ "v0" ] ],
+    [ "pwr1:VCC", "sw1:1a", "red", [ "v0" ] ],
+    [ "pwr1:VCC", "sw1:2a", "red", [ "v0" ] ],
+    [ "pwr1:VCC", "sw1:3a", "red", [ "v0" ] ],
+    [ "chip1:EXTIN1", "sw1:2b", "red", [ "v4.28", "h-93.8" ] ],
+    [ "sw1:3b", "chip1:EXTIN2", "yellow", [ "h0" ] ],
+    [ "sw1:7b", "chip1:EXTIN6", "gray", [ "h0" ] ],
+    [ "sw1:8b", "chip1:EXTIN7", "gray", [ "v0.49", "h93.8" ] ],
+    [ "sw1:1b", "chip1:EXTIN0", "green", [ "v-3.34", "h93.8" ] ],
+    [ "pwr6:GND", "led1:C", "black", [ "v0" ] ],
+    [ "pwr6:GND", "led2:C", "black", [ "v0" ] ],
+    [ "sw1:1b", "led5:A", "green", [ "h2.69", "v-62.42", "h-0.2", "v-32.27" ] ],
+    [ "sw1:2b", "led7:A", "red", [ "v-0.16", "h27.46", "v-0.28", "h1.17" ] ],
+    [
+      "chip1:EXTIN2",
+      "led6:A",
+      "yellow",
+      [ "v3.66", "h-15.96", "v-0.28", "h-21.28", "v-44.78", "h0.28" ]
+    ],
+    [ "pwr3:GND", "led7:C", "black", [ "v0.33", "h-17.28" ] ],
+    [ "pwr3:GND", "led5:C", "black", [ "v0.33", "h-49.49" ] ],
+    [ "chip1:IN0", "gate11:A", "green", [ "h0" ] ],
+    [ "chip1:IN1", "gate11:B", "red", [ "h84.68", "v11.01" ] ],
+    [ "gate11:OUT", "gate7:A", "black", [ "v0" ] ],
+    [ "gate8:OUT", "gate10:A", "black", [ "v0" ] ],
+    [ "gate11:OUT", "gate8:A", "black", [ "v0" ] ],
+    [ "chip1:IN2", "gate7:B", "yellow", [ "h51.32", "v14.57", "h113.74", "v-5.68" ] ],
+    [ "chip1:IN2", "gate8:B", "yellow", [ "h51.9", "v54.44" ] ],
+    [ "chip1:IN0", "gate9:A", "green", [ "h33.25", "v51.19" ] ],
+    [ "chip1:IN1", "gate9:B", "red", [ "h22.26", "v104.06" ] ],
+    [ "gate9:OUT", "gate10:B", "black", [ "v0.01", "h108.44", "v-23.58", "h15.81" ] ],
+    [ "pwr3:GND", "led6:C", "black", [ "h-92.98" ] ],
+    [ "sw1:4b", "chip1:EXTIN3", "gray", [ "v-0.32", "h93.25" ] ],
+    [ "sw1:5b", "chip1:EXTIN4", "gray", [ "h0" ] ],
+    [ "sw1:6b", "chip1:EXTIN5", "gray", [ "h0" ] ],
+    [ "gate7:OUT", "chip2:OUT0", "cyan", [ "v0.42", "h17.33", "v10.81" ] ],
+    [ "chip2:EXTOUT0", "led1:A", "cyan", [ "v-0.27", "h50.6", "v-22.63" ] ],
+    [ "gate10:OUT", "chip2:OUT5", "orange", [ "v-0.21", "h8.9", "v-3.9" ] ],
+    [ "chip2:EXTOUT5", "led2:A", "orange", [ "h14.88", "v4.04" ] ],
+    [ "led3:C", "pwr3:GND", "green", [ "v0" ] ],
+    [ "led4:C", "pwr3:GND", "green", [ "v0" ] ],
+    [ "led3:A", "sw1:4b", "green", [ "v0" ] ],
+    [ "led4:A", "sw1:5b", "green", [ "v0" ] ],
+    [ "led8:C", "pwr6:GND", "green", [ "v9.6", "h66.8", "v-144" ] ],
+    [ "led8:A", "chip2:EXTOUT3", "green", [ "v9.6", "h-48", "v-124.8" ] ],
+    [ "gate1:A", "chip1:IN3", "green", [ "h-67.2", "v-153.6" ] ],
+    [ "gate1:B", "chip1:IN4", "green", [ "h-57.6", "v-163.2" ] ],
+    [ "gate2:A", "gate4:A", "green", [ "h-28.8", "v76.8" ] ],
+    [ "gate4:OUT", "gate5:A", "green", [ "v0" ] ],
+    [ "gate5:B", "gate3:OUT", "green", [ "h0" ] ],
+    [ "gate3:A", "chip1:IN3", "green", [ "h0" ] ],
+    [ "gate3:B", "chip1:IN4", "green", [ "h0" ] ],
+    [ "gate1:OUT", "gate2:A", "green", [ "v0" ] ],
+    [ "gate4:B", "chip1:IN2", "green", [ "h0" ] ],
+    [ "gate2:B", "chip1:IN2", "green", [ "h0" ] ],
+    [ "clk1:CLK", "chip1:EXTCLK", "green", [ "v0" ] ],
+    [ "chip1:CLK", "led9:A", "green", [ "v-36.31", "h85.22" ] ],
+    [ "led9:C", "pwr3:GND", "green", [ "v9.6", "h47.6", "v-57.6", "h-172.8" ] ],
+    [ "chip2:OUT3", "gate2:OUT", "green", [ "h-48.98", "v171.6" ] ],
+    [ "gate5:OUT", "chip2:OUT6", "green", [ "v-201.6", "h-19.2", "v-38.4" ] ]
+  ],
+  "dependencies": {}
+}
