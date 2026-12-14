@@ -1,0 +1,67 @@
+105. Printing statistics.
+
+=== nand_cell ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+        3        - wires
+        3        - wire bits
+        3        - public wires
+        3        - public wire bits
+        3        - ports
+        3        - port bits
+        1   10.886 cells
+        1   10.886   sg13cmos5l_nand2_2
+
+   Chip area for module '\nand_cell': 10.886400
+     of which used for sequential elements: 0.000000 (0.00%)
+
+=== tt_um_wokwi_483395410362600449 ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+        8        - wires
+       22        - wire bits
+        8        - public wires
+       22        - public wire bits
+        4        - ports
+       18        - port bits
+        8   58.061 cells
+        8   58.061   sg13cmos5l_buf_1
+        4        - submodules
+        4        -   nand_cell
+
+   Chip area for module '\tt_um_wokwi_483395410362600449': 58.060800
+     of which used for sequential elements: 0.000000 (0.00%)
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        |        +-Area including submodules.
+        |        | 
+       12  101.606 tt_um_wokwi_483395410362600449
+        1   10.886 nand_cell
+
+        +----------Count including submodules.
+        |        +-Area including submodules.
+        |        | 
+       20        - wires
+       34        - wire bits
+       20        - public wires
+       34        - public wire bits
+       16        - ports
+       30        - port bits
+        -        - memories
+        -        - memory bits
+        -        - processes
+       12  101.606 cells
+        8   58.061   sg13cmos5l_buf_1
+        4   43.546   sg13cmos5l_nand2_2
+        4   43.546 submodules
+        4   43.546   nand_cell
+
+   Chip area for top module '\tt_um_wokwi_483395410362600449': 101.606400
+     of which used for sequential elements: 0.000000 (0.00%)
+
