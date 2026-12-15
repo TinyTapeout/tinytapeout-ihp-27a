@@ -1,0 +1,57 @@
+# Tiny Tapeout project information
+project:
+  title: "uFPGA" # Project title
+  author: "Samuel Darrall" # Your name
+  discord: "" # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
+  description: "Micro FPGA fabric: LUT4 logic blocks on a serial configuration chain" # One line description of what your project does
+  language: "SystemVerilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
+  clock_hz: 50000000 # Clock frequency in Hz (or 0 if not applicable)
+
+  # How many tiles your design occupies? A single tile is about 202x155 uM.
+  tiles: "1x1" # Valid values: 1x1, 1x2, 2x2, 3x2, 4x2, 6x2, 8x2, 3x4, 4x4, 5x4, 6x4 or 8x4
+
+  # Your top module name must start with "tt_um_". Make it unique by including your github username:
+  top_module:  "tt_um_tlablab_ufpga"
+
+  # List your project's source files here.
+  # Source files must be in ./src and you must list each source file separately, one per line.
+  # Don't forget to also update `PROJECT_SOURCES` in test/Makefile.
+  source_files:
+    - "project.sv"
+    - "fpga_clb.sv"
+
+# The pinout of your project. Leave unused pins blank. DO NOT delete or add any pins.
+# This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
+pinout:
+  # Inputs
+  ui[0]: "IN0"
+  ui[1]: "IN1"
+  ui[2]: "IN2"
+  ui[3]: "IN3"
+  ui[4]: "IN4"
+  ui[5]: "IN5"
+  ui[6]: "IN6"
+  ui[7]: "IN7"
+
+  # Outputs
+  uo[0]: "CLB0"
+  uo[1]: "CLB1"
+  uo[2]: "CLB2"
+  uo[3]: "CLB3"
+  uo[4]: "CLB4"
+  uo[5]: "CLB5"
+  uo[6]: "CLB6"
+  uo[7]: "CLB7"
+
+  # Bidirectional pins
+  uio[0]: "CFG_EN"
+  uio[1]: "CFG_DATA"
+  uio[2]: "CFG_OUT"
+  uio[3]: ""
+  uio[4]: ""
+  uio[5]: ""
+  uio[6]: ""
+  uio[7]: ""
+
+# Do not change!
+yaml_version: 6
