@@ -8,8 +8,8 @@
 // Interface stub for the hand-drawn analog layout (gds/tt_um_midna_cryo_ihp.gds).
 // The behaviour is analog; this file only declares the ports for the flow.
 module tt_um_midna_cryo_ihp (
-    input  wire       VGND,
-    input  wire       VDPWR,    // 1.8v power supply
+//    input  wire       VGND,
+//    input  wire       VDPWR,    // 1.8v power supply
     input  wire [7:0] ui_in,    // Dedicated inputs
     output wire [7:0] uo_out,   // Dedicated outputs
     input  wire [7:0] uio_in,   // IOs: Input path
