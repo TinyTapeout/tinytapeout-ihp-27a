@@ -2,9 +2,9 @@ VERSION 5.7 ;
   NOWIREEXTENSIONATPIN ON ;
   DIVIDERCHAR "/" ;
   BUSBITCHARS "[]" ;
-MACRO tt_um_eggfly_xo
+MACRO tt_um_eggfly_tile8
   CLASS BLOCK ;
-  FOREIGN tt_um_eggfly_xo ;
+  FOREIGN tt_um_eggfly_tile8 ;
   ORIGIN 0.000 0.000 ;
   SIZE 202.080 BY 154.980 ;
   PIN VGND
@@ -497,6 +497,6 @@ MACRO tt_um_eggfly_xo
         RECT 164.140 5.315 165.720 151.630 ;
         RECT 168.240 5.315 191.140 151.630 ;
   END
-END tt_um_eggfly_xo
+END tt_um_eggfly_tile8
 END LIBRARY
 
