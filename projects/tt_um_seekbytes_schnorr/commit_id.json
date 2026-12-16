@@ -1,8 +1,8 @@
 {
   "app": "Tiny Tapeout main a329b99e",
   "repo": "https://github.com/seekbytes/schnorr-signature",
-  "commit": "55ae4569c4b870e6bf3872830c85dc932c18ffa0",
-  "workflow_url": "https://github.com/seekbytes/schnorr-signature/actions/runs/49304186139",
+  "commit": "dd6a1e0ea668afcc303d2205bacf798a5c5da566",
+  "workflow_url": "https://github.com/seekbytes/schnorr-signature/actions/runs/49778716999",
   "project_id": 7888,
   "sort_id": 1797257966301
 }
