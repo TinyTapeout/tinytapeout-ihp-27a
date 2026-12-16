@@ -1,4 +1,4 @@
-module tt_um_eggfly_xo (clk,
+module tt_um_eggfly_tile8 (clk,
     ena,
     rst_n,
     ui_in,
