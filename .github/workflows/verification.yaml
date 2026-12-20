@@ -16,7 +16,7 @@ jobs:
     env:
       PDK_ROOT: ${{ github.workspace }}/IHP-Open-PDK
       PDK: ihp-sg13cmos5l
-      TT_CONFIG: ihp-sg13cmos5l-25.yaml
+      TT_CONFIG: ihp-sg13cmos5l-36.yaml
 
     # ubuntu
     runs-on: ubuntu-26.04
