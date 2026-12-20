@@ -1,0 +1,58 @@
+# Tiny Tapeout project information
+project:
+  title:        "CDC Stream FIFO (Async FIFO with Skid-Buffered Output)"      # Project title
+  author:       "Avronil"      # Your name
+  discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
+  description:  "16x8 dual-clock FIFO with Gray-code CDC, followed by a registered valid/ready skid buffer"      # One line description of what your project does
+  language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
+  clock_hz:     50000000       # Clock frequency in Hz (or 0 if not applicable)
+
+  # How many tiles your design occupies? A single tile is about 202x155 uM.
+  tiles: "1x1"          # Valid values: 1x1, 1x2, 2x2, 3x2, 4x2, 6x2, 8x2, 3x4, 4x4, 5x4, 6x4 or 8x4
+
+  # Your top module name must start with "tt_um_". Make it unique by including your github username:
+  top_module:  "tt_um_basuavronil_cdc_fifo"
+
+  # List your project's source files here.
+  # Source files must be in ./src and you must list each source file separately, one per line.
+  # Don't forget to also update `PROJECT_SOURCES` in test/Makefile.
+  source_files:
+    - "project.v"
+    - "async_fifo.v"
+    - "skid_buffer.v"
+
+# The pinout of your project. Leave unused pins blank. DO NOT delete or add any pins.
+# This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
+pinout:
+  # Inputs: FIFO write data (write clock domain, clk)
+  ui[0]: "DATA_IN_0"
+  ui[1]: "DATA_IN_1"
+  ui[2]: "DATA_IN_2"
+  ui[3]: "DATA_IN_3"
+  ui[4]: "DATA_IN_4"
+  ui[5]: "DATA_IN_5"
+  ui[6]: "DATA_IN_6"
+  ui[7]: "DATA_IN_7"
+
+  # Outputs: skid-buffered read data (read clock domain, RD_CLK)
+  uo[0]: "DATA_OUT_0"
+  uo[1]: "DATA_OUT_1"
+  uo[2]: "DATA_OUT_2"
+  uo[3]: "DATA_OUT_3"
+  uo[4]: "DATA_OUT_4"
+  uo[5]: "DATA_OUT_5"
+  uo[6]: "DATA_OUT_6"
+  uo[7]: "DATA_OUT_7"
+
+  # Bidirectional pins
+  uio[0]: "WINC"
+  uio[1]: "M_READY"
+  uio[2]: "RD_CLK"
+  uio[3]: "WFULL"
+  uio[4]: "M_VALID"
+  uio[5]: "REMPTY"
+  uio[6]: ""
+  uio[7]: ""
+
+# Do not change!
+yaml_version: 6
