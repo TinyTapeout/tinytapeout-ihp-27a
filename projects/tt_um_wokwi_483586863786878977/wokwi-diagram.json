@@ -6,20 +6,20 @@
     {
       "type": "wokwi-dip-switch-8",
       "id": "sw1",
-      "top": 620.3,
-      "left": -1073.7,
+      "top": 1186.7,
+      "left": 2727.9,
       "rotate": 90,
       "attrs": {}
     },
     {
       "type": "wokwi-clock-generator",
       "id": "clock1",
-      "top": 441.6,
-      "left": -1094.4,
+      "top": 998.4,
+      "left": 2707.2,
       "attrs": { "frequency": "10000" }
     },
     { "type": "wokwi-gnd", "id": "pwr2", "top": 854.4, "left": 2735.4, "attrs": {} },
-    { "type": "wokwi-vcc", "id": "pwr1", "top": 567.16, "left": -1094.4, "attrs": {} },
+    { "type": "wokwi-vcc", "id": "pwr1", "top": 1123.96, "left": 2707.2, "attrs": {} },
     {
       "type": "wokwi-7segment",
       "id": "sevseg1",
@@ -30,33 +30,33 @@
     {
       "type": "wokwi-slide-switch",
       "id": "sw2",
-      "top": 426.8,
-      "left": -1014.5,
+      "top": 983.6,
+      "left": 2787.1,
       "attrs": { "value": "1" }
     },
     {
       "type": "wokwi-pushbutton",
       "id": "btn1",
-      "top": 447.8,
-      "left": -960,
+      "top": 1004.6,
+      "left": 2841.6,
       "attrs": { "color": "grey", "label": "Step", "bounce": "0", "key": "s" }
     },
-    { "type": "wokwi-vcc", "id": "pwr3", "top": 423.16, "left": -873.6, "attrs": {} },
+    { "type": "wokwi-vcc", "id": "pwr3", "top": 979.96, "left": 2928, "attrs": {} },
     {
       "type": "board-tt-block-input",
       "id": "ttin",
-      "top": 568.67,
-      "left": -974.4,
+      "top": 1125.47,
+      "left": 2827.2,
       "attrs": { "verilogRole": "input" }
     },
     {
       "type": "wokwi-pushbutton",
       "id": "btn2",
-      "top": 495.8,
-      "left": -1113.6,
+      "top": 1052.6,
+      "left": 2688,
       "attrs": { "color": "grey", "label": "RESET", "bounce": "0", "key": "r" }
     },
-    { "type": "wokwi-gnd", "id": "gnd1", "top": 537.6, "left": -1143, "attrs": {} },
+    { "type": "wokwi-gnd", "id": "gnd1", "top": 1094.4, "left": 2658.6, "attrs": {} },
     {
       "type": "board-tt-block-output",
       "id": "ttout",
@@ -67,23 +67,23 @@
     {
       "type": "wokwi-resistor",
       "id": "r2",
-      "top": 503.15,
-      "left": -1190.4,
+      "top": 1059.95,
+      "left": 2611.2,
       "attrs": { "value": "1000" }
     },
-    { "type": "wokwi-vcc", "id": "pwr5", "top": 471.16, "left": -1209.6, "attrs": {} },
+    { "type": "wokwi-vcc", "id": "pwr5", "top": 1027.96, "left": 2592, "attrs": {} },
     {
       "type": "wokwi-text",
       "id": "text3",
-      "top": 364.8,
-      "left": -1209.6,
+      "top": 921.6,
+      "left": 2592,
       "attrs": { "text": "1. TinyTapeout Test Board Inputs\n" }
     },
     {
       "type": "wokwi-text",
       "id": "text5",
-      "top": 675.78,
-      "left": 2618.4,
+      "top": 681.6,
+      "left": 2620.8,
       "attrs": { "text": "4. Seven-segment output\n" }
     },
     {
@@ -260,8 +260,8 @@
     {
       "type": "wokwi-text",
       "id": "rg_help",
-      "top": 681.6,
-      "left": -1209.6,
+      "top": 1238.4,
+      "left": 2592,
       "attrs": {
         "text": "Reaction game\nSW1 = START (on to arm, off to clear)\nSW2 = HIT (flip on when the dot lights)\nWait 1.6-3.3 s\nDot = GO   digit = time x ~51 ms (F = too slow)\n'-' = false start\nSlide switch to clock (10 kHz)"
       }
