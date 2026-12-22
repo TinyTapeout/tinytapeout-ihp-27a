@@ -1,41 +1,33 @@
-119. Printing statistics.
+105. Printing statistics.
 
 === tt_um_tlablab_ufpga ===
 
         +----------Local Count, excluding submodules.
         |        +-Local Area, excluding submodules.
         |        | 
-      162        - wires
-      197        - wire bits
-       79        - public wires
-      114        - public wire bits
+       70        - wires
+      105        - wire bits
+       70        - public wires
+      105        - public wire bits
         8        - ports
        43        - port bits
-      157 3.45E+03 cells
-        1   14.515   sg13cmos5l_and4_1
-        1    7.258   sg13cmos5l_buf_1
-        2    90.72   sg13cmos5l_buf_16
-        1   23.587   sg13cmos5l_buf_8
-       39 1.91E+03   sg13cmos5l_dfrbpq_1
-        8  217.728   sg13cmos5l_dlhrq_1
-        2   10.886   sg13cmos5l_inv_1
-        1   10.886   sg13cmos5l_inv_4
-       28  508.032   sg13cmos5l_mux2_1
-        5   99.792   sg13cmos5l_mux2_2
-        2   14.515   sg13cmos5l_nand2_1
-        3   27.216   sg13cmos5l_nand2b_1
-        1    9.072   sg13cmos5l_nand3_1
-        1   10.886   sg13cmos5l_nand4_1
-        7   50.803   sg13cmos5l_nor2_1
-        8   72.576   sg13cmos5l_nor3_1
-        1   10.886   sg13cmos5l_nor4_1
-        3   65.318   sg13cmos5l_nor4_2
-       26  188.698   sg13cmos5l_tiehi
-       14  101.606   sg13cmos5l_tielo
-        3        -   tlablab_ufpga_tile
+       71  700.358 cells
+        2   18.144   sg13cmos5l_and2_1
+        9   65.318   sg13cmos5l_buf_1
+        2   18.144   sg13cmos5l_buf_2
+        9  212.285   sg13cmos5l_buf_8
+        4   21.773   sg13cmos5l_inv_1
+       19  137.894   sg13cmos5l_nand2_1
+       12  108.864   sg13cmos5l_nand3_1
+        2   14.515   sg13cmos5l_nor2_1
+        3   27.216   sg13cmos5l_nor2b_1
+        1   12.701   sg13cmos5l_nor2b_2
+        4   36.288   sg13cmos5l_nor3_1
+        3   27.216   sg13cmos5l_o21ai_1
+        1        -   tlablab_ufpga_array
 
-   Area for cell type \tlablab_ufpga_tile is unknown!
+   Area for cell type \tlablab_ufpga_array is unknown!
 
-   Chip area for module '\tt_um_tlablab_ufpga': 3445.545600
-     of which used for sequential elements: 1910.563200 (55.45%)
+   Chip area for module '\tt_um_tlablab_ufpga': 700.358400
+     of which used for sequential elements: 0.000000 (0.00%)
 
