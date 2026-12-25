@@ -1,0 +1,59 @@
+# Tiny Tapeout project information
+project:
+  title:        "Asynchronous Logic" # Project title
+  author:       "Tommy Thorn"        # Your name
+  discord:      "tommythorn"         # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
+  description:  "An Asynchronous Multiplier Example, again" # One line description of what your project does
+  language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
+  clock_hz:     0       # Clock frequency in Hz (or 0 if not applicable)
+
+  # How many tiles your design occupies? A single tile is about 202x155 uM.
+  tiles: "1x1"          # Valid values: 1x1, 1x2, 2x2, 3x2, 4x2, 6x2, 8x2, 3x4, 4x4, 5x4, 6x4 or 8x4
+
+  # Your top module name must start with "tt_um_". Make it unique by including your github username:
+  top_module:  "tt_um_tommythorn_async_logic"
+
+  # List your project's source files here.
+  # Source files must be in ./src and you must list each source file separately, one per line.
+  # Don't forget to also update `PROJECT_SOURCES` in test/Makefile.
+  source_files:
+    - "project.v"
+    - "cells.v"
+    - "tokenflow.v"
+    - "loops.v"
+
+# The pinout of your project. Leave unused pins blank. DO NOT delete or add any pins.
+# This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
+pinout:
+  # Inputs
+  ui[0]: "ack"
+  ui[1]: "C-element test input a; error flag self-test"
+  ui[2]: "C-element test input b; sync clock tune bit 3"
+  ui[3]: "free-run: tie ack to req on chip"
+  ui[4]: "variant select bit 0"
+  ui[5]: "variant select bit 1"
+  ui[6]: "sync clock tune bit 0"
+  ui[7]: "sync clock tune bit 1"
+
+  # Outputs
+  uo[0]: "req"
+  uo[1]: "result_0"
+  uo[2]: "result_1"
+  uo[3]: "result_2"
+  uo[4]: "result_3"
+  uo[5]: "result_4"
+  uo[6]: "result_5"
+  uo[7]: "result_6"
+
+  # Bidirectional pins
+  uio[0]: "result_7"
+  uio[1]: "result rate: period is 256 results"
+  uio[2]: "sync clock tune bit 2 (input)"
+  uio[3]: "error: a result was wrong (sticky)"
+  uio[4]: "ring oscillator / 1024"
+  uio[5]: "cgate0 q"
+  uio[6]: "cgate1 q"
+  uio[7]: "XOR of all inputs"
+
+# Do not change!
+yaml_version: 6
