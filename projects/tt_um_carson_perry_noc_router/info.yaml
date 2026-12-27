@@ -1,0 +1,62 @@
+# Tiny Tapeout project information
+# Modified by Carson Perry (2026) from info.yaml of the Tiny Tapeout
+# ttihp-verilog-template: project fields, source list and pinout filled in.
+project:
+  title:        "3x3 NoC router"      # Project title
+  author:       "Carson Perry"      # Your name
+  discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
+  description:  "3-input, 3-output 8-bit packet router with depth-2 FIFOs, round-robin arbitration and ready/valid pins"      # One line description of what your project does
+  language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
+  clock_hz:     10000000       # Clock frequency in Hz (or 0 if not applicable)
+
+  # How many tiles your design occupies? A single tile is about 202x155 uM.
+  tiles: "1x1"          # Valid values: 1x1, 1x2, 2x2, 3x2, 4x2, 6x2, 8x2, 3x4, 4x4, 5x4, 6x4 or 8x4
+
+  # Your top module name must start with "tt_um_". Make it unique by including your github username:
+  top_module:  "tt_um_carson_perry_noc_router"
+
+  # List your project's source files here.
+  # Source files must be in ./src and you must list each source file separately, one per line.
+  # Don't forget to also update `PROJECT_SOURCES` in test/Makefile.
+  source_files:
+    - "rt_fifo.v"
+    - "rt_rr_arb.v"
+    - "router_core.v"
+    - "tt_um.v"
+    - "tt_um_carson_perry_noc_router.v"
+
+# The pinout of your project. Leave unused pins blank. DO NOT delete or add any pins.
+# This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
+pinout:
+  # Inputs
+  ui[0]: "IN_DATA0"
+  ui[1]: "IN_DATA1"
+  ui[2]: "IN_DATA2"
+  ui[3]: "IN_DATA3"
+  ui[4]: "IN_DATA4"
+  ui[5]: "IN_DATA5"
+  ui[6]: "IN_DATA6"
+  ui[7]: "IN_DATA7"
+
+  # Outputs
+  uo[0]: "OUT_DATA0 / NOT_EMPTY0"
+  uo[1]: "OUT_DATA1 / NOT_EMPTY1"
+  uo[2]: "OUT_DATA2 / NOT_EMPTY2"
+  uo[3]: "OUT_DATA3 / IN_FULL0"
+  uo[4]: "OUT_DATA4 / IN_FULL1"
+  uo[5]: "OUT_DATA5 / IN_FULL2"
+  uo[6]: "OUT_DATA6 / ERR"
+  uo[7]: "OUT_DATA7 / 0"
+
+  # Bidirectional pins
+  uio[0]: "DEST0"
+  uio[1]: "DEST1"
+  uio[2]: "SEL0"
+  uio[3]: "SEL1"
+  uio[4]: "IN_VALID"
+  uio[5]: "OUT_READY"
+  uio[6]: "IN_READY"
+  uio[7]: "OUT_VALID"
+
+# Do not change!
+yaml_version: 6
