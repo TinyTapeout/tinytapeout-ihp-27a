@@ -1,0 +1,47 @@
+148. Printing statistics.
+
+=== tt_um_builtin_words_wide ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     2955        - wires
+     2990        - wire bits
+      249        - public wires
+      284        - public wire bits
+        8        - ports
+       43        - port bits
+     2971 3.69E+04 cells
+       57  723.946   sg13cmos5l_a21o_1
+      348 3.16E+03   sg13cmos5l_a21oi_1
+      106 1.54E+03   sg13cmos5l_a221oi_1
+       87  943.828   sg13cmos5l_a22oi_1
+       82  743.904   sg13cmos5l_and2_1
+       19  241.315   sg13cmos5l_and3_1
+        7  101.606   sg13cmos5l_and4_1
+        1    7.258   sg13cmos5l_buf_1
+      212 1.04E+04   sg13cmos5l_dfrbpq_1
+       89  484.445   sg13cmos5l_inv_1
+       26  471.744   sg13cmos5l_mux2_1
+        8  304.819   sg13cmos5l_mux4_1
+      364 2.64E+03   sg13cmos5l_nand2_1
+      118 1.07E+03   sg13cmos5l_nand2b_1
+      148 1.34E+03   sg13cmos5l_nand3_1
+       24  304.819   sg13cmos5l_nand3b_1
+       26  283.046   sg13cmos5l_nand4_1
+      375   2721.6   sg13cmos5l_nor2_1
+       77  698.544   sg13cmos5l_nor2b_1
+      106  961.632   sg13cmos5l_nor3_1
+       24  261.274   sg13cmos5l_nor4_1
+      339 3.08E+03   sg13cmos5l_o21ai_1
+       41  371.952   sg13cmos5l_or2_1
+       13   165.11   sg13cmos5l_or3_1
+        6   87.091   sg13cmos5l_or4_1
+        7   50.803   sg13cmos5l_tiehi
+        3   21.773   sg13cmos5l_tielo
+      140 2.03E+03   sg13cmos5l_xnor2_1
+      118 1.71E+03   sg13cmos5l_xor2_1
+
+   Chip area for module '\tt_um_builtin_words_wide': 36907.050600
+     of which used for sequential elements: 10385.625600 (28.14%)
+
