@@ -104,7 +104,8 @@ The cells are instantiated directly, and marked `(* keep *)`.
 - `uio[3]` — error: some result since reset was wrong, missing or repeated
 - `uio[4]` — ring oscillator divided by 1024
 - `uio[5]`, `uio[6]` — test C-elements, resetting to 0 and 1
-- `uio[7]` — XOR reduction of all inputs, as a pin connectivity self-test
+- `uio[7]` — XOR reduction of all inputs, its own pad included, as a pin connectivity
+  self-test: still or oscillating, see below
 
 ## Measurements
 
@@ -164,8 +165,11 @@ corner file describes.
 
 ## How to test
 
-`uio[7]` first: toggle any input and watch it change. That confirms the
-I/O path before trusting anything else on the tile.
+`uio[7]` first, with `rst_n` held low so that nothing else moves. It is the XOR of all
+inputs, and a pad always feeds back what the chip drives, so it is also an input to itself:
+it holds still while the parity of the others is even, and oscillates, at a rate set by the
+pads, while it is odd. Toggle any one of `ui[7:0]`, `uio[2]` or `clk` and it must change from
+one to the other. That confirms the I/O path before trusting anything else on the tile.
 
 Then the C-elements: `uio[5]` and `uio[6]` follow `ui[1]` and `ui[2]` when those
 agree and hold when they differ.
