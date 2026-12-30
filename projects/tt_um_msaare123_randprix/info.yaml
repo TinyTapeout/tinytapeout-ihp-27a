@@ -1,0 +1,79 @@
+# Tiny Tapeout project information
+project:
+  title:        "Randprix"      # Project title
+  author:       "msaare123"      # Your name
+  discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
+  description:  "True random number generator based on edge-racing ring oscillators, with an Ascon crypto device"      # One line description of what your project does
+  language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
+  clock_hz:     50000000       # Clock frequency in Hz (or 0 if not applicable)
+
+  # How many tiles your design occupies? A single tile is about 202x155 uM.
+  tiles: "2x2"          # Valid values: 1x1, 1x2, 2x2, 3x2, 4x2, 6x2, 8x2, 3x4, 4x4, 5x4, 6x4 or 8x4
+
+  # Your top module name must start with "tt_um_". Make it unique by including your github username:
+  top_module:  "tt_um_msaare123_randprix"
+
+  # List your project's source files here.
+  # Source files must be in ./src and you must list each source file separately, one per line.
+  # The top-level test reads this list too.
+  source_files:
+    - "project.v"
+    - "common/sync_2ff.v"
+    - "common/i2c_slave.v"
+    - "common/clock_gate.v"
+    - "common/latch.v"
+    - "common/latch_shift.v"
+    - "randprix/gp_trim_dec.v"
+    - "randprix/gp_stop_det.v"
+    - "randprix/gp_race_ctrl.v"
+    - "randprix/gp_racer_ch.v"
+    - "randprix/gp_shift_reg.v"
+    - "randprix/gp_i2c_regs.v"
+    - "randprix/gp_sampler.v"
+    - "randprix/gp_stats.v"
+    - "randprix/gp_limits.v"
+    - "randprix/gp_health_gate.v"
+    - "randprix/gp_combiner.v"
+    - "randprix/gp_tuner.v"
+    - "randprix/gp_cal_ctrl.v"
+    - "randprix/gp_trng_core.v"
+    - "paddock/pd_ascon_perm.v"
+    - "paddock/pd_ascon.v"
+    - "paddock/pd_ctrl.v"
+    - "paddock/pd_core.v"
+
+# The pinout of your project. Leave unused pins blank. DO NOT delete or add any pins.
+# This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
+pinout:
+  # Inputs
+  ui[0]: "I2C address bit 0"
+  ui[1]: "I2C address bit 1"
+  ui[2]: "Inhibit"
+  ui[3]: ""
+  ui[4]: ""
+  ui[5]: ""
+  ui[6]: ""
+  ui[7]: ""
+
+  # Outputs
+  uo[0]: "Racer 0 lap clock / 256 (debug)"
+  uo[1]: "Racer 1 lap clock / 256 (debug)"
+  uo[2]: ""
+  uo[3]: ""
+  uo[4]: "Ready"
+  uo[5]: "Alarm"
+  uo[6]: "Raw bit (debug)"
+  uo[7]: "Raw valid (debug)"
+
+  # Bidirectional pins
+  uio[0]: "Generator IRQ (open drain, active low)"
+  uio[1]: "SDA (open drain)"
+  uio[2]: "SCL"
+  uio[3]: "Paddock IRQ (open drain, active low)"
+  uio[4]: ""
+  uio[5]: ""
+  uio[6]: ""
+  uio[7]: ""
+
+# Do not change!
+yaml_version: 6
