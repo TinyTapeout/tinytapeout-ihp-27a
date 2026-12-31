@@ -1,0 +1,47 @@
+154. Printing statistics.
+
+=== tt_um_nanofabric_v2 ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     1541        - wires
+     1576        - wire bits
+      176        - public wires
+      211        - public wire bits
+        8        - ports
+       43        - port bits
+     1557 2.07E+04 cells
+       32  406.426   sg13cmos5l_a21o_1
+      138 1.25E+03   sg13cmos5l_a21oi_1
+       32  464.486   sg13cmos5l_a221oi_1
+       63  683.462   sg13cmos5l_a22oi_1
+       49  444.528   sg13cmos5l_and2_1
+       11  139.709   sg13cmos5l_and3_1
+        3   43.546   sg13cmos5l_and4_1
+        1    7.258   sg13cmos5l_buf_1
+      164 8.03E+03   sg13cmos5l_dfrbpq_1
+       72   391.91   sg13cmos5l_inv_1
+       38  689.472   sg13cmos5l_mux2_1
+        1   38.102   sg13cmos5l_mux4_1
+      149 1.08E+03   sg13cmos5l_nand2_1
+       31  281.232   sg13cmos5l_nand2b_1
+       65   589.68   sg13cmos5l_nand3_1
+       15  190.512   sg13cmos5l_nand3b_1
+       21  228.614   sg13cmos5l_nand4_1
+      175  1270.08   sg13cmos5l_nor2_1
+       37  335.664   sg13cmos5l_nor2b_1
+       56  508.032   sg13cmos5l_nor3_1
+       21  228.614   sg13cmos5l_nor4_1
+      138 1.25E+03   sg13cmos5l_o21ai_1
+       29  263.088   sg13cmos5l_or2_1
+       10  127.008   sg13cmos5l_or3_1
+        3   43.546   sg13cmos5l_or4_1
+      168 1.22E+03   sg13cmos5l_tiehi
+        8   58.061   sg13cmos5l_tielo
+       17  246.758   sg13cmos5l_xnor2_1
+       10  145.152   sg13cmos5l_xor2_1
+
+   Chip area for module '\tt_um_nanofabric_v2': 20663.634600
+     of which used for sequential elements: 8034.163200 (38.88%)
+
