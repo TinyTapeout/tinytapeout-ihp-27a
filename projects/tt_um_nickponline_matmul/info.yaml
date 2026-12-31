@@ -1,0 +1,42 @@
+project:
+  title: "Three ways to multiply matrices"
+  author: "nickponline"
+  discord: ""
+  description: "Compare parallel, serial and systolic signed 3x3 matrix multipliers with the same inputs."
+  language: "Verilog"
+  clock_hz: 1000000
+  tiles: "2x2"
+  top_module: "tt_um_nickponline_matmul"
+  source_files:
+    - "project.v"
+    - "parallel.v"
+    - "serial.v"
+    - "systolic.v"
+
+pinout:
+  ui[0]: "Data 0"
+  ui[1]: "Data 1"
+  ui[2]: "Data 2"
+  ui[3]: "Data 3 (sign)"
+  ui[4]: "Write addr 0 / read addr 2"
+  ui[5]: "Write addr 1 / read addr 3"
+  ui[6]: "Write addr 2"
+  ui[7]: "Write enable"
+  uo[0]: "Result 0"
+  uo[1]: "Result 1"
+  uo[2]: "Result 2"
+  uo[3]: "Result 3"
+  uo[4]: "Result 4"
+  uo[5]: "Result 5"
+  uo[6]: "Result 6"
+  uo[7]: "Result 7"
+  uio[0]: "Write addr 3 / read addr 0"
+  uio[1]: "Write addr 4 / read addr 1"
+  uio[2]: "Mode 0"
+  uio[3]: "Mode 1"
+  uio[4]: "Start"
+  uio[5]: "Done (out)"
+  uio[6]: ""
+  uio[7]: "Result 8 (out)"
+
+yaml_version: 6
