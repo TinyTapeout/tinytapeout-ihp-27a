@@ -1,0 +1,41 @@
+# Tiny Tapeout project information — spec v9 (29 Dec 2026)
+# Replace the template's info.yaml values with these. Keep spaces, no tabs.
+project:
+  title:        "DFT MLP 3-3-2-1 with scan and JTAG TAP"
+  author:       "Raja"
+  discord:      ""
+  description:  "3-3-2-1 ReLU MLP, y=relu(x*w+b) in every neuron, 36-flop scan chain and IEEE 1149.1 TAP"
+  language:     "Verilog"
+  clock_hz:     10000000
+  tiles:        "1x1"
+  top_module:   "tt_um_raja_dft_mlp_mac"
+  source_files:
+    - "project.v"
+
+pinout:
+  ui[0]: "DATA[0]"
+  ui[1]: "DATA[1]"
+  ui[2]: "DATA[2]"
+  ui[3]: "DATA[3]"
+  ui[4]: "TRST_n"
+  ui[5]: "TDI"
+  ui[6]: "TMS"
+  ui[7]: "TCK"
+  uo[0]: "READ_DATA[0]"
+  uo[1]: "READ_DATA[1]"
+  uo[2]: "READ_DATA[2]"
+  uo[3]: "READ_DATA[3]"
+  uo[4]: ""
+  uo[5]: ""
+  uo[6]: ""
+  uo[7]: "TDO"
+  uio[0]: "ADDR[0]"
+  uio[1]: "ADDR[1]"
+  uio[2]: "ADDR[2]"
+  uio[3]: "WR"
+  uio[4]: "SCAN_EN"
+  uio[5]: "SCAN_IN"
+  uio[6]: "READ_EN"
+  uio[7]: ""
+
+yaml_version: 6
