@@ -1,0 +1,58 @@
+
+# Tiny Tapeout project information
+project:
+  title:        "Tiny 4-bit CPU with VGA monitor" # Project title
+  author:       "GauthamNandi"      # Your name
+  discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
+  description:  "4-bit CPU with RAM, Fibonacci ROM, and a VGA register monitor"
+  language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
+  clock_hz:     25175000       # Clock frequency in Hz (or 0 if not applicable)
+
+  # IHP SG13CMOS5L 1x1 tile: 202.08 x 154.98 micrometres.
+  tiles: "1x1"          # Valid values: 1x1, 1x2, 2x2, 3x2, 4x2, 6x2 or 8x2
+
+  # Your top module name must start with "tt_um_". Make it unique by including your github username:
+  top_module:  "tt_um_GauthamNandi_testproject"
+  
+  # List your project's source files here. Source files must be in ./src and you must list each source file separately, one per line:
+  source_files:
+    - "tt_um_GauthamNandi_testproject.v"
+    - "hvsync_generator.v"
+    - "tiny_cpu.v"
+    - "program_rom.v"
+    - "cpu_display.v"
+
+# The pinout of your project. Leave unused pins blank. DO NOT delete or add any pins.
+pinout:
+  # Inputs
+  ui[0]: "Run CPU (0 = pause / single step)"
+  ui[1]: "Fast run (1 = 60 Hz, 0 = 3.75 Hz)"
+  ui[2]: "Single-step button (active high)"
+  ui[3]: "External instruction mode"
+  ui[4]: "IN data bit 0"
+  ui[5]: "IN data bit 1"
+  ui[6]: "IN data bit 2"
+  ui[7]: "IN data bit 3"
+
+  # Outputs
+  uo[0]: "R1"
+  uo[1]: "G1"
+  uo[2]: "B1"
+  uo[3]: "VSync"
+  uo[4]: "R0"
+  uo[5]: "G0"
+  uo[6]: "B0"
+  uo[7]: "HSync"
+
+  # Bidirectional pins
+  uio[0]: "Instruction operand bit 0 (input)"
+  uio[1]: "Instruction operand bit 1 (input)"
+  uio[2]: "Instruction operand bit 2 (input)"
+  uio[3]: "Instruction operand bit 3 (input)"
+  uio[4]: "Instruction opcode bit 0 (input)"
+  uio[5]: "Instruction opcode bit 1 (input)"
+  uio[6]: "Instruction opcode bit 2 (input)"
+  uio[7]: "Instruction opcode bit 3 (input)"
+
+# Do not change!
+yaml_version: 6
